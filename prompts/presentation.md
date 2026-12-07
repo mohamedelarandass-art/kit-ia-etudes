@@ -6,7 +6,8 @@ Comptez une dizaine de messages en tout. La limite du compte gratuit compte les 
 
 - **La consigne** du professeur, ou le thème tel qu'il a été donné.
 - **Vos notes** de la journée.
-- **Une présentation modèle**, pour la forme seulement.
+- **`modele.pptx`** : une présentation dont la mise en page vous plaît, réduite à 5 ou 6 diapositives (couverture, chiffres clés, texte et photos, tableau, schéma, conclusion). Supprimez les autres dans PowerPoint : chaque diapositive en trop coûte des tokens.
+- **Le réglage** : Paramètres > Capacités > « Code execution and file creation » activé. Sans lui, pas de `.pptx`.
 - **`photos.docx`** : un document Word avec 15 photos au plus.
   - Réduisez chaque photo : JPEG, environ 1 600 px de large, moins de 300 Ko.
   - Partez du fichier `photos-modele.docx` de ce kit.
@@ -22,11 +23,27 @@ Joignez les quatre documents et collez ce prompt, en remplaçant ce qui est entr
 ```
 grilling
 
+Tu es un expert en conception de présentations orales scientifiques : goût
+sûr, esthétique sobre, clarté, simplicité. Pense à tout ce qu'un expert
+vérifie sans qu'on le lui dise : une idée par diapositive, un titre-phrase
+qui dit le message, une hiérarchie visuelle nette, des alignements sur une
+grille, des espaces blancs généreux, un contraste lisible au projecteur, des
+couleurs, polices et marges cohérentes, des photos grandes et nettes plutôt
+que nombreuses et petites, une légende sous chaque photo, les chiffres clés
+mis en valeur, rien qui déborde, un rythme qui alterne les types de
+diapositives, et un texte qui soutient l'oral au lieu de le remplacer.
+
 Présentation orale de [durée] min, par [noms], pour [professeur], sur le thème
 de la consigne jointe. Joints : la consigne, mes notes, photos.docx et
-modele.pptx (pour la forme seulement, jamais pour le contenu).
+modele.pptx.
 
-Pose seulement les questions dont la réponse change le contenu, la plus
+modele.pptx sert de modèle pour la mise en page, la typographie, les
+espacements et la hiérarchie seulement. N'en reprends ni le contenu ni les
+couleurs. Avant de construire, décris en 5 lignes la grille que tu en retiens
+et propose une palette de 4 couleurs (hex) tirée du thème : une dominante,
+deux d'appui, un accent.
+
+Pose seulement les questions dont la réponse change le résultat, la plus
 importante d'abord, chacune avec ta recommandation. Ne produis rien avant ma
 réponse.
 
@@ -36,7 +53,7 @@ Règles de contenu :
   ou [C] calcul ;
 - aucun chiffre inventé : marque [?] si tu doutes, et demande-moi.
 
-Règles de forme : style sobre, palette [couleurs]. Titres en 28 pt, texte
+Règles de forme : la palette tirée du thème. Titres en 28 pt, texte
 entre 16 et 18 pt, jamais sous 12 pt, 60 mots au plus par diapositive, mêmes
 marges partout.
 ```
