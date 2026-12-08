@@ -40,6 +40,13 @@ Ouvrez le fichier du skill voulu dans le dossier `skills-md/`, copiez tout son t
 - Si une information manque dans vos notes, l'IA doit vous la demander, pas l'inventer.
 - Vous relisez tout : c'est votre nom qui est sur le travail.
 
+## Pour aller plus loin
+
+- **Matt Pocock** : tous ses skills (grilling, handoff, wayfinder, et ceux pour les vrais projets de code) sur github.com/mattpocock/skills. Ils existent aussi en plugin, pour avoir toujours la dernière version. Ils marchent en gratuit, mais servent surtout aux longs travaux, donc plutôt aux comptes Pro.
+- **wayfinder** (dans le même dépôt) : pour les gros travaux flous de plusieurs semaines, comme le PFE.
+- **Fireship** : l'actualité tech en vidéos courtes, youtube.com/@Fireship.
+- **Reddit** : les communautés r/ClaudeAI, r/ClaudeCode et r/codex, pour voir comment les autres s'en servent.
+
 ## Crédits et licences
 
 - `grilling` et `handoff` sont adaptés des skills de Matt Pocock : github.com/mattpocock/skills (licence MIT).
