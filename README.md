@@ -46,6 +46,16 @@ Ouvrez le fichier du skill voulu dans le dossier `skills-md/`, copiez tout son t
 - **wayfinder** (dans le même dépôt) : pour les gros travaux flous de plusieurs semaines, comme le PFE.
 - **Fireship** : l'actualité tech en vidéos courtes, youtube.com/@Fireship.
 - **Reddit** : les communautés r/ClaudeAI, r/ClaudeCode et r/codex, pour voir comment les autres s'en servent.
+- **The Gray Cat** (YouTube) : l'IA appliquée au code (Cursor, MCP).
+- **Google AI Plus, offre étudiante** : https://gemini.google/mc/students/?hl=fr
+
+## Le support du séminaire
+
+Le dossier [`support/`](support/) contient le support du séminaire (`seminaire-etudiants.excalidraw`). Pour le voir, allez sur excalidraw.com, puis menu > Open, et choisissez le fichier. Les noms des personnes ont été retirés ou floutés.
+
+## Outils
+
+- [`outils/fit-espacement/`](outils/fit-espacement/) : corrige le texte qui déborde dans un PowerPoint, en mesurant avec PowerPoint lui-même. Il faut Windows et PowerPoint. Le README du dossier explique comment l'utiliser et ce qu'il ne fait pas.
 
 ## Crédits et licences
 
